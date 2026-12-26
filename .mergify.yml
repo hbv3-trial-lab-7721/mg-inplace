@@ -1,0 +1,11 @@
+merge_queue:
+  max_parallel_checks: 1
+queue_rules:
+  - name: default
+    batch_size: 1
+    merge_method: merge
+    update_method: merge
+    queue_conditions:
+      - check-success = test
+    merge_conditions:
+      - check-success = test
